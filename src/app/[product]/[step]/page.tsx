@@ -582,7 +582,7 @@ export default function ConfiguratorStepPage() {
   const flatColorMap: Record<string, string> = {
     schwarz: '#111111',
     weiss: '#ffffff',
-    grau: '#9ca3af',
+    grau: '#4d4d4d',
     dunkelgrau: '#4b5563',
     hellgrau: '#d1d5db',
     rot: '#e11d48',
